@@ -1,0 +1,10 @@
+{
+  "Lua.workspace.library": [
+    "/home/philippe/Documents/devstuff/lua/love-api-master",
+    "${3rd}/love2d/library",
+		"lib"
+  ],
+  "Lua.diagnostics.globals": ["love"],
+	"Lua.runtime.version": "LuaJIT",
+	"Lua.workspace.checkThirdParty": false,
+}
